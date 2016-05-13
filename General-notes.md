@@ -7,4 +7,4 @@ switching to HLT_Mu50 in the muon channel and cuts are changed to pt > 53. (from
 
 Fix name for MWW in JER
 
-why do histograms with PDF variation have large uncertainties?
+why do histograms with PDF variation have large uncertainties?This is understood and fixed, uncertainties are properly set now.
